@@ -1,22 +1,20 @@
 <h1 align="center">Hi, I'm Noureddine Biallach 👋</h1>
 
 <p align="center">
-  Software development student at <b>42</b> · Building solid foundations in <b>C</b> and low-level programming
+  Software development student at <b>1337</b> (42 Network) · Building solid foundations in <b>C</b> and low-level programming
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/42-Student-000000?style=for-the-badge&logo=42&logoColor=white" alt="42"/>
-  <img src="https://img.shields.io/badge/Open%20to-Internships%20%26%20Freelance-2ea44f?style=for-the-badge" alt="Open to work"/>
+  <img src="https://img.shields.io/badge/1337-42%20Network-000000?style=for-the-badge&logo=42&logoColor=white" alt="1337 - 42 Network"/>
 </p>
 
 ---
 
 ## About me
 
-- 🎓 Studying software development through the 42 curriculum
+- 🎓 Studying software development at 1337, part of the 42 Network
 - 🔧 Focused on memory management, system calls and clean, Norm-compliant C
 - 🌱 Currently working on **Get_Next_Line** and the next 42 projects
-- 💼 Open to internships, junior roles and freelance projects
 
 ## Tech stack
 
