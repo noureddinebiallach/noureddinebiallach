@@ -22,14 +22,27 @@ Software development student at **1337 | 42 Network**.
   <img src="https://skillicons.dev/icons?i=c,linux,bash,git,github,vscode,vim&theme=dark" alt="Tech stack"/>
 </div>
 
+
 ## `$ ls ~/projects`
 
-| Project | Description | Status |
-|:---|:---|:---|
-| [Libft](https://github.com/noureddinebiallach/LIBFT) | Custom C library | Complete |
-| [ft_printf](https://github.com/noureddinebiallach/ft_printf) | Custom printf implementation | Complete |
-| get_next_line | Reading files line by line | Complete |
-| push_swap | Sorting using two stacks | In progress |
+<div align="center">
+
+<img src="assets/projects-3d.svg" width="100%" alt="Animated 3D projects"/>
+
+</div>
+
+<div align="center">
+
+[**Libft**](https://github.com/noureddinebiallach/LIBFT)
+&nbsp;&nbsp;·&nbsp;&nbsp;
+[**ft_printf**](https://github.com/noureddinebiallach/ft_printf)
+&nbsp;&nbsp;·&nbsp;&nbsp;
+**get_next_line**
+&nbsp;&nbsp;·&nbsp;&nbsp;
+**push_swap**
+
+</div>
+
 
 ## `$ git log --graph --oneline`
 
